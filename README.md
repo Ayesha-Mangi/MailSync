@@ -58,3 +58,11 @@ Use the simulator tab to test your own examples.
 - Contact details are shared only in the match emails (the other person's address), never on the dashboard.
 - A match needs similarity >= threshold, opposite intent, the same category (or one side "Other"), and a different sender.
 - Match emails are suggestions: people must confirm with each other that it is the same item.
+
+### Group Members
+| Name | Student ID |
+| --- | --- |
+| Ayesha Noor | 023-24-0023 |
+| M.Khizar | 023-24-0019 |
+| Shahrukh | 023-24-0030 |
+
